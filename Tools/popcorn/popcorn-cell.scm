@@ -412,7 +412,7 @@
                                           "                  "
                                           "                  "
                                           "                  ")))
-                    (if (equal? (mosfet-xaxis mosfet) xpos)
+                    (if (<= (mosfet-xaxis mosfet) xpos)
                         ; mosfet found for this coordinates
                         (cond
                             [(mosfet-nmos? mosfet)
